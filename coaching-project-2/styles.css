@@ -1,0 +1,387 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+h1,h2,h3,h4,h5,h6,p{
+  margin: 0;
+  padding: 0;
+}
+.header {
+    font-family: 'Gowun Batang',sans-serif;
+  background-color: #FCFAF6;
+  padding: 15px 40px;
+}
+
+.nav {
+  display: flex;
+  gap: 40px;
+  padding-bottom: 12px;
+  border-bottom:1px solid #e4e4e4;
+  margin-bottom: 16px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  padding: 6px 12px;
+  position: relative;
+  transition: 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #7b3fe4;
+}
+
+.announcement{
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Rethink Sans', sans-serif;
+    padding-top:16px;
+    padding-bottom:16px;
+    padding-inline: 24px;
+    background-color: #F6F0E4;
+    border-radius: 10px;
+}
+
+.lincolin{
+    font-family: 'Gowun Batang',sans-serif;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap:30px;
+    padding-top: 30px;
+    padding-bottom: 37px;
+    
+}
+
+.commited{
+    font-size:16px;
+}
+
+.school{
+  font-size:40px;
+}
+
+.join{
+    color:black;
+    text-decoration: none; 
+}
+
+.hero-img{
+    width: 100%;
+    height:100%;
+}
+.what{
+    font-family: 'Gowun Batang',sans-serif;
+    font-weight: 400;
+    text-align: center;
+    font-size: 70px;
+    margin-bottom:85px;
+    padding-top: 60px;
+}
+.club{
+    font-size: 16px;
+    padding-top:50px;
+    padding-bottom: 40px;
+    font-family: 'Rethink Sans', sans-serif;
+}
+.speach{
+    font-family: 'Gowun Batang',sans-serif;
+    font-size:30px;
+    padding-bottom: 40px;
+}
+.club-details{
+    text-align: center;
+}
+.what{
+    display: flex;
+    flex-direction: column;
+    gap:50px;
+}
+.wht{
+    font-family: 'Rethink Sans', sans-serif;
+    font-size:16px;
+}
+.safe{
+    padding-bottom:20px;
+    font-size: 16px;
+}
+.ready{
+    font-family: 'Gowun Batang',sans-serif;
+    font-size:30px;
+    padding-left:80px;
+    padding-right:80px;
+}
+.what-who-block{
+    display: flex;
+    justify-content:center ;
+}
+.room{
+    padding-top:25px;
+    font-size: 30px;
+   font-family: 'Gowun Batang',sans-serif;
+}
+.when-where-block{
+    gap:190px;
+}
+.who-block{
+   gap:120px;
+}
+
+.chairs-img{
+    width: 100%;
+    height: 605px;
+    object-fit: cover;
+    object-position: center;
+
+
+}
+.chair-div{
+        padding-inline:50px;
+
+}
+.news{
+       font-family: 'Gowun Batang',sans-serif;
+       font-size: 70px;
+       text-align: center;
+
+}
+.lincolin-overall-img{
+   width: 100%;
+    height: 352px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+}
+.lastest-news-sec1{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    border:1px solid #E4E4E4;
+    margin-left: 48px;
+    margin-right: 48px;
+    margin-bottom: 20px;
+}
+.news{
+    padding-top:65px;
+    padding-bottom: 60px;
+}
+.lincolin-overall-img-div{
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 50px;
+    padding-right: 40px;
+}
+.regional{
+    padding-right:40px;
+}
+.place{
+    padding-left:40px;
+    padding-right:40px;
+
+}
+.sec2-div{
+    padding-inline: 80px;
+    border:1px solid #E4E4E4;
+}
+.upcoming{
+    font-size: 16px;
+    font-family: 'Rethink Sans',sans-serif;
+
+
+}
+.lunch{
+    font-size: 30px;
+    font-family: 'Gowun Batang',sans-serif;
+
+}
+.sec2-img{
+   width: auto;
+    height: 192px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+}
+.section-two-div{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap:20px;
+    padding-inline: 80px;
+    width:560px;
+    padding-top:30px;
+    justify-content: center;
+    border: 1px solid #E4E4E4;
+}
+
+.congrats{
+    font-size: 16px;
+    font-family: 'Rethink Sans',sans-serif;
+    color:#5B5B5B;
+    padding-bottom: 56px;
+    padding-top:56px;
+}
+
+.johnny{
+    font-size: 30px;
+    font-family: 'Gowun Batang',sans-serif;
+}
+
+.sec3-img{
+    width:198px;
+    height:199px;
+    border-radius: 100px;
+}
+.section2-div{
+    padding-inline:50px;
+    justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+    width:auto;
+}
+.sec-two-div{
+    width:582px;
+}
+.section2-div{
+    margin-bottom:64px;
+}
+.results-2025{
+    font-family: 'Gowun Batang',sans-serif;
+    font-size: 70px;
+    font-weight: 400;
+    padding-top: 50px;
+}
+.regional-result{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom:56px;
+    max-width: 1040px;
+
+}
+.duo{
+    border-left: 1px solid #E4E4E4;
+    padding-left:20px;
+    font-family: 'Gowun Batang',sans-serif;
+    font-size: 30px;
+     
+
+}
+.debate{
+  font-size:16px;
+  font-family: 'Rethink Sans',sans-serif;
+
+}
+.reg-2025{
+    padding-left: 110px;
+    display: flex;
+    flex-direction: column;
+    gap:50px;
+}
+.speech-events{
+    display: flex;
+    flex-direction: column;
+    gap:75px;
+    
+}
+.join-us{
+    color: white;
+    
+}
+.voices{
+    font-size: 70px;
+    font-family: 'Gowun Batang',sans-serif;
+    padding-top:88px;
+    padding-inline: 148.5px;
+
+
+}
+.footer-sec1{
+    color: white;
+    background-image: url("footer-img.png");
+    background-size: cover;
+    width:100%;
+    height:332px;
+    width:auto;
+    text-align: center;
+    object-fit: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+.voices-height{
+    line-height: 20px;
+}
+
+.footer-sec2{
+    background-color: #545454;
+    padding-top: 146.33px;
+    padding-bottom:30px;
+    padding-inline: 50px;
+}
+.voices-height{
+padding-top: 30px;
+}
+.debate-sec{
+     display: flex;
+     color: white;
+     justify-content: space-between;
+     padding-right: 50px;
+    
+}
+.debate{
+    font-size: 30px;
+    font-family: 'Gowun Batang',sans-serif;
+
+}
+.rights{
+    color: white;
+    font-size:16px;
+    font-family: 'Rethink Sans',sans-serif;
+    
+}
+@media (max-width: 412px) {
+  p {
+    margin-bottom: 5px; /* reduce gap on mobile */
+  }
+
+  a {
+    display: inline-block; /* optional for spacing control */
+  }
+  .what-who-block{
+    flex-direction: column;
+  }
+  .section2-div{
+    flex-direction: column;
+  }
+  .regional-result{
+    flex-direction: column;
+    gap: 30px;
+  }
+  .voices{
+
+    font-size: 48px;
+    text-align: center;
+    padding-inline: 68px;
+    padding-top: 0px;
+  }
+    .footer-sec2{
+        font-size: 20px;
+        padding-top: 60px;
+        text-align: left;
+    }
+    .debate-sec {
+        flex-direction: column;
+        gap:30px;
+        
+    }
+    .debate{
+        padding-bottom:20px;
+        font-size: 30px;
+    }
+    
+}
+
+
+
